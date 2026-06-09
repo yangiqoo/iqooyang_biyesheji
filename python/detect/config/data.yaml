@@ -1,0 +1,50 @@
+﻿dataset_name: IPN_HAND
+
+root: D:/study_tool/pycharm/project/fushi/database/IPN_HAND
+
+videos:
+  train_dir: D:/study_tool/pycharm/project/fushi/database/IPN_HAND/videos/train
+  test_dir: D:/study_tool/pycharm/project/fushi/database/IPN_HAND/videos/test
+
+labels:
+  class_map_file: D:/study_tool/pycharm/project/fushi/database/IPN_HAND/videos/label/classIdx.txt
+  train_annot_file: D:/study_tool/pycharm/project/fushi/database/IPN_HAND/videos/label/Annot_TrainList.txt
+  test_annot_file: D:/study_tool/pycharm/project/fushi/database/IPN_HAND/videos/label/Annot_TestList.txt
+  train_video_list_file: D:/study_tool/pycharm/project/fushi/database/IPN_HAND/videos/label/Video_TrainList.txt
+  test_video_list_file: D:/study_tool/pycharm/project/fushi/database/IPN_HAND/videos/label/Video_TestList.txt
+
+outputs:
+  annotation_dir: D:/study_tool/pycharm/project/fushi/database/IPN_HAND/annotations
+  cache_dir: D:/study_tool/pycharm/project/fushi/database/IPN_HAND/cache
+
+classes:
+  num_classes: 14
+  background_name: D0X
+  background_id: 1
+
+landmarks:
+  train_output_dir: D:/study_tool/pycharm/project/fushi/database/IPN_HAND/cache/landmarks/train
+  test_output_dir: D:/study_tool/pycharm/project/fushi/database/IPN_HAND/cache/landmarks/test
+  visualize_dir: D:/study_tool/pycharm/project/fushi/database/IPN_HAND/cache/visualize
+
+  max_num_hands: 1
+  model_complexity: 0
+  min_detection_confidence: 0.5
+  min_tracking_confidence: 0.5
+
+  segment_buffer: 3
+  frame_step: 2
+  save_visualization: false
+  max_videos_per_split: 0
+
+clips:
+  train_output_dir: D:/study_tool/pycharm/project/fushi/database/IPN_HAND/cache/clips/train
+  test_output_dir: D:/study_tool/pycharm/project/fushi/database/IPN_HAND/cache/clips/test
+  train_index_file: D:/study_tool/pycharm/project/fushi/database/IPN_HAND/annotations/clip_index_train.csv
+  test_index_file: D:/study_tool/pycharm/project/fushi/database/IPN_HAND/annotations/clip_index_test.csv
+
+  sequence_length: 32
+  min_valid_frames: 4
+  skip_background: false
+  remap_label_to_zero_based: true
+

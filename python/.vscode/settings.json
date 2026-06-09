@@ -1,0 +1,10 @@
+{
+    "python.defaultInterpreterPath": "D:\\study_tool\\Anaconda\\envs\\pythonProject\\python.exe",
+    "python.linting.enabled": true,
+    "python.linting.pylintEnabled": true,
+    "python.formatting.provider": "black",
+    "[python]": {
+        "editor.formatOnSave": true,
+        "editor.defaultFormatter": "ms-python.python"
+    }
+}

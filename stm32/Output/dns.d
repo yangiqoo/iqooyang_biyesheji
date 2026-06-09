@@ -1,0 +1,14 @@
+..\..\output\dns.o: ..\..\Middlewares\LWIP\src\core\dns.c
+..\..\output\dns.o: ..\..\Middlewares\lwip\src\include\lwip/opt.h
+..\..\output\dns.o: ..\..\Middlewares\lwip\arch\lwipopts.h
+..\..\output\dns.o: ..\..\Middlewares\lwip\src\include\lwip/debug.h
+..\..\output\dns.o: ..\..\Middlewares\lwip\src\include\lwip/arch.h
+..\..\output\dns.o: ..\..\Middlewares\lwip\arch/cc.h
+..\..\output\dns.o: D:\DMDK5.36\ARM\ARMCC\Bin\..\include\stdlib.h
+..\..\output\dns.o: D:\DMDK5.36\ARM\ARMCC\Bin\..\include\stdio.h
+..\..\output\dns.o: D:\DMDK5.36\ARM\ARMCC\Bin\..\include\stddef.h
+..\..\output\dns.o: D:\DMDK5.36\ARM\ARMCC\Bin\..\include\stdint.h
+..\..\output\dns.o: D:\DMDK5.36\ARM\ARMCC\Bin\..\include\inttypes.h
+..\..\output\dns.o: D:\DMDK5.36\ARM\ARMCC\Bin\..\include\limits.h
+..\..\output\dns.o: D:\DMDK5.36\ARM\ARMCC\Bin\..\include\ctype.h
+..\..\output\dns.o: ..\..\Middlewares\lwip\src\include\lwip/opt.h

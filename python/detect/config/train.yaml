@@ -1,0 +1,19 @@
+train:
+  train_index_file: D:/study_tool/pycharm/project/fushi/database/IPN_HAND/annotations/clip_index_train.csv
+  test_index_file: D:/study_tool/pycharm/project/fushi/database/IPN_HAND/annotations/clip_index_test.csv
+
+  batch_size: 32
+  num_workers: 0
+  epochs: 40
+  lr: 0.001
+  weight_decay: 0.0001
+
+  num_classes: 14
+  feature_dim: 63
+  sequence_length: 32
+  hidden_size: 128
+  num_layers: 2
+  dropout: 0.3
+
+  save_dir: D:/study_tool/pycharm/project/fushi/runs/train_lstm
+  device: cuda

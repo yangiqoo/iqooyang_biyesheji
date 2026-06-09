@@ -1,0 +1,40 @@
+# =============================================================================
+# 毕业设计「手势识别」项目 — 核心依赖（RTSP / MediaPipe / LSTM / 预处理 / 训练）
+# =============================================================================
+#
+# 安装顺序建议：
+#   1) 先按 PyTorch 官网选择 CUDA 版本安装 torch、torchvision，例如：
+#        pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
+#      若无独显，可改用 CPU 轮子或去掉 --index-url。
+#   2) 再在本目录执行：
+#        pip install -r requirements.txt
+#
+# 弱光增强（IAT）依赖 third_party 内工程及 timm；不需要增强可仍保留 timm 或按需注释。
+# 更长的历史环境列表见 requirements-legacy.txt。
+# =============================================================================
+
+# ----- 深度学习 -----
+torch>=2.1.0,<2.8
+torchvision>=0.16.0,<0.23
+
+# ----- 视觉与流 -----
+opencv-contrib-python>=4.8.0,<5
+mediapipe>=0.10.9,<0.11
+av>=12.0.0,<18
+
+# ----- 数值与配置 -----
+numpy>=1.26.0,<3
+scipy>=1.11.0,<2
+pandas>=2.0.0,<3
+PyYAML>=6.0.1,<7
+tqdm>=4.65.0,<5
+
+# ----- Web 演示（仅 detect/apis/webserver.py）-----
+fastapi>=0.100.0,<1
+uvicorn[standard]>=0.22.0,<1
+
+# ----- 弱光 IAT（detect/utils/light_enhance.py）-----
+timm>=1.0.0,<2
+
+# ----- 可选：画图 / 实验脚本 -----
+matplotlib>=3.8.0,<4

@@ -1,0 +1,14 @@
+..\..\output\netbuf.o: ..\..\Middlewares\LWIP\src\api\netbuf.c
+..\..\output\netbuf.o: ..\..\Middlewares\lwip\src\include\lwip/opt.h
+..\..\output\netbuf.o: ..\..\Middlewares\lwip\arch\lwipopts.h
+..\..\output\netbuf.o: ..\..\Middlewares\lwip\src\include\lwip/debug.h
+..\..\output\netbuf.o: ..\..\Middlewares\lwip\src\include\lwip/arch.h
+..\..\output\netbuf.o: ..\..\Middlewares\lwip\arch/cc.h
+..\..\output\netbuf.o: D:\DMDK5.36\ARM\ARMCC\Bin\..\include\stdlib.h
+..\..\output\netbuf.o: D:\DMDK5.36\ARM\ARMCC\Bin\..\include\stdio.h
+..\..\output\netbuf.o: D:\DMDK5.36\ARM\ARMCC\Bin\..\include\stddef.h
+..\..\output\netbuf.o: D:\DMDK5.36\ARM\ARMCC\Bin\..\include\stdint.h
+..\..\output\netbuf.o: D:\DMDK5.36\ARM\ARMCC\Bin\..\include\inttypes.h
+..\..\output\netbuf.o: D:\DMDK5.36\ARM\ARMCC\Bin\..\include\limits.h
+..\..\output\netbuf.o: D:\DMDK5.36\ARM\ARMCC\Bin\..\include\ctype.h
+..\..\output\netbuf.o: ..\..\Middlewares\lwip\src\include\lwip/opt.h
